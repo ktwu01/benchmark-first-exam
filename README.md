@@ -1,15 +1,33 @@
-# Benchmarks' First Exam
+# Benchmarks' First Exam (BFE 1.0)
 
-**Benchmarks' First Exam (BFE)** is the title of the paper *Benchmarks' First Exam: 13 Levels of AI Benchmarks* by Koutian Wu (UT Austin): a 13-level taxonomy (L0-L12) that places every AI benchmark on the ladder of what it actually examines.
+**Benchmarks' First Exam (BFE 1.0)** is the 13-level taxonomy (L0–L12) introduced in *Benchmarks' First Exam: 13 Levels of AI Benchmarks* by **Koutian Wu** ([Benchmark Radar](https://benchmark-radar.org), `k@benchmark-radar.org`).
 
-The exam family so far examines models: Humanity's Last Exam (HLE), Humanity's First Exam (HFE, Google DeepMind, 2026), Scientists' First Exam (SFE), Embodied First Exam (EFE), and Benchmarks' Last Exam, which audits benchmarks at the end of the line. Benchmarks' First Exam turns the exam around at the start of the line: before a benchmark examines a model, the benchmark itself sits an exam — the levels say which one it is ready for.
+Before a benchmark examines an AI system, it sits an exam of its own: **which ability does a passing score require?** BFE 1.0 orders AI benchmarks across all domains from retrieval (L0) to predicting any state of the world (L12), separating harder known-answer exams (L0–L8) from benchmarks that score answers nobody held when the run started (L9–L12).
 
-## Names held
+## Links
 
-- Paper: *Benchmarks' First Exam: 13 Levels of AI Benchmarks* (repo: ktwu01/levels-of-benchmarks-paper)
-- GitHub organizations: benchmark-first-exam, benchmarks-first-exam
-- This repository
+- **Website:** https://benchmarkfirstexam.com (also reachable via https://benchmarksfirstexam.com)
+- **Paper PDF:** https://benchmarkfirstexam.com/assets/paper.pdf
+- **Zenodo (latest / Concept DOI):** https://doi.org/10.5281/zenodo.24616507 (v1.0.0: https://doi.org/10.5281/zenodo.24643984)
+- **alphaXiv:** https://www.alphaxiv.org/abs/2611.ai-benchmarks-difficulty-levels
+- **Data source:** [Benchmark Radar v0.16.0](https://github.com/ktwu01/benchmark-radar/releases/tag/v0.16.0)
 
-## Status
+## Key Findings (Jul–Nov 2026 Census)
 
-Name claimed 2026-11-28 by Koutian Wu (UT Austin). Related: Benchmark Radar, the living database of AI benchmarks.
+- **33,735** records labelled (**29,891** discovery records across 41 sources + **3,844** catalog benchmarks across 6 leaderboards/registries).
+- **74.0%** of levelled new benchmarks (and **90.4%** of catalog benchmarks; **81.1%** of **4,525** exact-identifier deduplicated levelled records) score a single known answer (L0–L2), a share that did not fall from August to November 2026.
+- Only **1 of 4,631** levelled benchmark records (**1 of 4,525** deduplicated) reaches L9 or above (an L10 live macro nowcast benchmark).
+- Blind second-labeller check (n = 1,500): **κ = 0.78** on benchmark identification; reproduces the level distribution.
+
+## Citation
+
+```bibtex
+@misc{wu2026bfe,
+  title     = {Benchmarks' First Exam: 13 Levels of AI Benchmarks},
+  author    = {Wu, Koutian},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24616507},
+  url       = {https://benchmarkfirstexam.com}
+}
+```
