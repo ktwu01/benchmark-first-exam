@@ -1,16 +1,16 @@
 # Benchmarks' First Exam (BFE 1.0)
 
-**Benchmarks' First Exam (BFE 1.0)** is the 13-level taxonomy (L0–L12) introduced in *Benchmarks' First Exam: 13 Levels of AI Benchmarks* by **Koutian Wu** ([Benchmark Radar](https://benchmark-radar.org), `k@benchmark-radar.org`).
+**Benchmarks' First Exam (BFE 1.0)** is the 13-level taxonomy (L0–L12) introduced in *Benchmarks' First Exam: 13 Levels of AI Benchmarks* by **Koutian Wu** (UT Austin) and **Ergan Shang** (Carnegie Mellon University). Contact: `k@benchmark-radar.org`.
 
 Before a benchmark examines an AI system, it sits an exam of its own: **which ability does a passing score require?** BFE 1.0 orders AI benchmarks across all domains from retrieval (L0) to predicting any state of the world (L12), separating harder known-answer exams (L0–L8) from benchmarks that score answers nobody held when the run started (L9–L12).
 
 ## Links
 
 - **Website:** https://benchmarkfirstexam.com (also reachable via https://benchmarksfirstexam.com)
+- **arXiv:** https://arxiv.org/abs/2612.02337
 - **Paper PDF:** https://benchmarkfirstexam.com/assets/paper.pdf
-- **Zenodo (latest / Concept DOI):** https://doi.org/10.5281/zenodo.24616507 (v1.0.0: https://doi.org/10.5281/zenodo.24643984)
 - **alphaXiv:** https://www.alphaxiv.org/abs/2611.ai-benchmarks-difficulty-levels
-- **Data source:** [Benchmark Radar v0.16.0](https://github.com/ktwu01/benchmark-radar/releases/tag/v0.16.0)
+- **Data source:** [Benchmark Radar](https://benchmark-radar.org)
 
 ## Key Findings (Jul–Nov 2026 Census)
 
@@ -23,11 +23,13 @@ Before a benchmark examines an AI system, it sits an exam of its own: **which ab
 
 ```bibtex
 @misc{wu2026bfe,
-  title     = {Benchmarks' First Exam: 13 Levels of AI Benchmarks},
-  author    = {Wu, Koutian},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24616507},
-  url       = {https://benchmarkfirstexam.com}
+  title         = {Benchmarks' First Exam: 13 Levels of AI Benchmarks},
+  author        = {Wu, Koutian and Shang, Ergan},
+  year          = {2026},
+  eprint        = {2612.02337},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  doi           = {10.48550/arXiv.2612.02337},
+  url           = {https://benchmarkfirstexam.com}
 }
 ```
