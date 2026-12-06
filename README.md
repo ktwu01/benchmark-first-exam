@@ -10,7 +10,9 @@ Before a benchmark examines an AI system, it sits an exam of its own: **which ab
 - **arXiv:** https://arxiv.org/abs/2612.02337
 - **Paper PDF:** https://benchmarkfirstexam.com/assets/paper.pdf
 - **alphaXiv:** https://www.alphaxiv.org/abs/2611.ai-benchmarks-difficulty-levels
-- **Data source:** [Benchmark Radar](https://benchmark-radar.org)
+- **Labels (Hugging Face):** https://huggingface.co/datasets/ktwu01/benchmark-radar/tree/main/bfe-1.0
+- **Data source:** [Benchmark Radar](https://benchmark-radar.org) ([code](https://github.com/ktwu01/benchmark-radar), [dataset](https://huggingface.co/datasets/ktwu01/benchmark-radar); census on release [v0.16.0](https://github.com/ktwu01/benchmark-radar/releases/tag/v0.16.0), model cards on [v0.18.0](https://github.com/ktwu01/benchmark-radar/releases/tag/v0.18.0))
+- **Interactive model-card chart:** https://benchmark-radar.org/bfe/
 
 ## Key Findings (Jul–Nov 2026 Census)
 
