@@ -21,6 +21,18 @@ Before a benchmark examines an AI system, it sits an exam of its own: **which ab
 - Only **1 of 4,631** levelled benchmark records (**1 of 4,525** deduplicated) reaches L9 or above (an L10 live macro nowcast benchmark).
 - Blind second-labeller check (n = 1,500): **κ = 0.78** on benchmark identification; reproduces the level distribution.
 
+## Figures
+
+**Figure 1. Most levelled benchmarks score one answer to a question.** Share of levelled benchmarks at each BFE 1.0 level, for 2,555 new benchmarks found from July to November 2026 and 2,076 catalog benchmarks. The x-axis breaks between 15% and 48%.
+
+![Figure 1: share of levelled benchmarks at each BFE 1.0 level](figures/levels.png)
+
+**Figure 2. What model cards report, placed on BFE 1.0.** Each point is one of 169 levelled benchmarks that appear in two or more of 121 model cards from 18 organizations, by level (x-axis) and number of cards (y-axis, log scale). 101 of 169 (59.8%) fall at L0 to L2; 2 reach L10, each in 2 cards.
+
+![Figure 2: benchmarks reported in model cards, by BFE 1.0 level and number of cards](figures/quadrant.png)
+
+Vector versions: [levels.pdf](figures/levels.pdf), [quadrant.pdf](figures/quadrant.pdf).
+
 ## Citation
 
 ```bibtex
