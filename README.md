@@ -19,7 +19,6 @@ Before a benchmark examines an AI system, it sits an exam of its own: **which ab
 - **33,735** records labelled (**29,891** discovery records across 41 sources + **3,844** catalog benchmarks across 6 leaderboards/registries).
 - **74.0%** of levelled new benchmarks (and **90.4%** of catalog benchmarks; **81.1%** of **4,525** exact-identifier deduplicated levelled records) score a single known answer (L0–L2), a share that did not fall from August to November 2026.
 - Only **1 of 4,631** levelled benchmark records (**1 of 4,525** deduplicated) reaches L9 or above (an L10 live macro nowcast benchmark).
-- Blind second-labeller check (n = 1,500): **κ = 0.78** on benchmark identification; reproduces the level distribution.
 
 ## Figures
 
