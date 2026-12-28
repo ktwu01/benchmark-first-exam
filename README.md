@@ -1,4 +1,4 @@
-# Benchmarks' First Exam (BFE 1.1)
+# [Benchmark Radar](https://github.com/ktwu01/benchmark-radar) — Benchmarks' First Exam (BFE 1.1)
 
 **Benchmarks' First Exam (BFE 1.1)** is the 13-level benchmark scale (L0–L12 across four structural bands) introduced in *Benchmarks' First Exam: 13 Levels of AI Benchmarks* by **Koutian Wu** (UT Austin, Benchmark Radar), **Ergan Shang** (Carnegie Mellon University), **Jiajun Xu** (MedArise, Inc.), and **Xinmei Yang** (Harvard University). Contact: `k@benchmark-radar.org`.
 
