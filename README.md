@@ -14,6 +14,44 @@ Before a benchmark examines an AI system, it sits an exam of its own: **what ans
 - **Data source:** [Benchmark Radar](https://benchmark-radar.org) ([code](https://github.com/ktwu01/benchmark-radar), [dataset](https://huggingface.co/datasets/ktwu01/benchmark-radar); census on release [v0.16.0](https://github.com/ktwu01/benchmark-radar/releases/tag/v0.16.0), model cards on [v0.18.0](https://github.com/ktwu01/benchmark-radar/releases/tag/v0.18.0))
 - **Interactive model-card chart:** https://benchmark-radar.org/bfe/
 
+## Classify a benchmark
+
+Use the [BFE 1.1 boundary tests and evidence requirements](https://benchmarkfirstexam.com/#rubric) to classify the task by what the grader checks. For example, a standalone programming contest problem stays at L1 or L2 even if the grader runs tests. L3 requires tests on changes to a real or realistic project.
+
+<details>
+<summary>Copy the BFE 1.1 task card</summary>
+
+For every level, document the scored outcome, agent-visible target, evaluator knowledge, verifier modality, verifier procedure and level rationale. For L9–L12, also record the run-start cutoff and the novelty check or resolution event.
+
+```text
+TASK: <id>
+BFE VERSION: 1.1
+LEVEL: L0 / L1 / ... / L12 / meta-evaluation / unclassified
+
+SCORED OUTCOME: <what decides pass or fail>
+AGENT-VISIBLE TARGET: <what the agent receives>
+EVALUATOR KNOWLEDGE: <what was known before the run>
+EVALUATION CUTOFF: <run-start timestamp; required for L9 to L12>
+NOVELTY CHECK OR RESOLUTION EVENT: <required for L9 to L12>
+VERIFIER MODALITY: <exact, executable, simulation, model judge, human expert, or hybrid>
+VERIFIER PROCEDURE: <checks, equivalence criteria, and evidence link>
+LEVEL RATIONALE: <one sentence>
+
+TAGS
+  horizon:     single-turn | multi-turn | cross-session | streaming | lifelong
+  state:       stateless | workspace | memory | persistent learning state
+  interaction: text | tools | browser | desktop | code | embodied | multi-agent
+  evaluation:  exact | executable | simulation | model judge | human expert
+  risk:        privacy | security | policy compliance | destructive action
+  resources:   latency | cost | compute | memory | network
+
+SLIM ASSESSMENT: <link or pending>
+CLASSIFIED BY: <name>
+DATE: <date>
+```
+
+</details>
+
 ## Key Findings (Census v0.16.0 & Model Cards v0.18.0)
 
 | BFE 1.1 Band | All census dedup. (v0.16.0, *n* = 4,525) | Shared 95: census blurbs (*n* = 20) | Shared 95: full sources (*n* = 90) | Model cards: benchmarks (v0.18.0, *n* = 169) | Model cards: mentions (v0.18.0, *n* = 1,613) |
